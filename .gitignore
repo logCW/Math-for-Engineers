@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# iCloud symlink — capture source, not tracked
+inbox/
+
+# Large textbook PDFs (exceed GitHub file size limit)
+*.pdf
+
+# Editor / IDE
+.vscode/
+.idea/
