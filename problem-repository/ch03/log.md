@@ -16,3 +16,6 @@
 | 2026-07-15 | 3.3 #23 | ✓ | — |
 | 2026-07-15 | 3.3 #25 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.3-25.md) |
 | 2026-07-15 | 3.3 #27 | ✓ | — |
+| 2026-07-15 | 3.3 #28 | ✓ | — |
+| 2026-07-15 | 3.3 #45 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.3-45.md) |
+| 2026-07-15 | 3.3 #57 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.3-57.md) |

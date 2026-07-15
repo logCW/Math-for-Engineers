@@ -32,3 +32,19 @@
   last_attempt: 2026-07-15
   next_review: 2026-07-16
   interval_index: 0
+- id: thomas15e-3.3-45
+  source: 'Thomas Calculus 15e, 3.3 #45'
+  chapter: '3'
+  topic: quotient-rule
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-16
+  interval_index: 0
+- id: thomas15e-3.3-57
+  source: 'Thomas Calculus 15e, 3.3 #57'
+  chapter: '3'
+  topic: quotient-rule
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-16
+  interval_index: 0
