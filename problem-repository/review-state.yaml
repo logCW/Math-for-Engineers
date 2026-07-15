@@ -1,0 +1,34 @@
+# review-state.yaml — active spaced-repetition queue.
+# Auto-managed by the session-log and daily-problems skills. Do not edit by hand.
+- id: thomas15e-2.4-17
+  source: 'Thomas Calculus 15e, 2.4 #17'
+  chapter: '2'
+  topic: one-sided-limits
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-18
+  interval_index: 1
+- id: thomas15e-3.3-3
+  source: 'Thomas Calculus 15e, 3.3 #3'
+  chapter: '3'
+  topic: power-rule
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-16
+  interval_index: 0
+- id: thomas15e-3.3-19
+  source: 'Thomas Calculus 15e, 3.3 #19'
+  chapter: '3'
+  topic: quotient-rule
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-16
+  interval_index: 0
+- id: thomas15e-3.3-25
+  source: 'Thomas Calculus 15e, 3.3 #25'
+  chapter: '3'
+  topic: quotient-rule
+  wrong_count: 1
+  last_attempt: 2026-07-15
+  next_review: 2026-07-16
+  interval_index: 0

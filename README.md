@@ -45,8 +45,24 @@ pip install pyyaml
 Show reviews due today:
 
 ```bash
-python scripts/select_problems.py
-python scripts/select_problems.py --as-of 2026-07-13   # pretend today is this date
+python scripts/select_problems.py                       # default = list
+python scripts/select_problems.py list --as-of 2026-07-13
+```
+
+Record a mistake (creates a new entry or resets the interval on repeat):
+
+```bash
+python scripts/select_problems.py mistake \
+  --id thomas15e-5.3-17 \
+  --source "Thomas Calculus 15e, 5.3 #17" \
+  --chapter 5 \
+  --topic definite-integral
+```
+
+Record a passed review (advances the interval or graduates the problem):
+
+```bash
+python scripts/select_problems.py pass --id thomas15e-5.3-17
 ```
 
 Run unit tests:
