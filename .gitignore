@@ -11,6 +11,9 @@ venv/
 # iCloud symlink — capture source, not tracked
 inbox/
 
+# Claude
+.claude/
+
 # Large textbook PDFs (exceed GitHub file size limit)
 *.pdf
 

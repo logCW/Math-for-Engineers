@@ -13,6 +13,16 @@ durable `mistakes/chNN/{id}.md` entry and enter the spaced-repetition queue.
 
 - All repo content is written in **English** — log rows, mistake bodies, and
   commit messages. Conversation with the user follows the user's language.
+- **All math expressions must be written in LaTeX**, not plain text or Unicode.
+  Inline: `$…$`. Display: `$$…$$`. Examples:
+  - `$\lim_{x \to -2^{-}} \frac{|x+2|}{x+2}$` not `lim_{x→−2⁻} |x+2|/(x+2)`.
+  - `$5t^3 - 3t^5$` not `5t³ − 3t⁵`.
+  - `$-x^2 + 3$` not `-x² + 3`.
+  - Averages: `$\text{avg}(f)$` per the repo convention.
+  This applies inside every field — `Where`, `Why`, `Lesson` — of the mistake
+  entry, and to any expression referenced in `notes/` or `blog-drafts/`.
+  Unicode superscripts and hand-typed operators render poorly in Markdown and
+  are hard to grep — LaTeX is the source of truth.
 - Never auto-confirm the mistake taxonomy — always show your draft and ask
   the user before writing anything.
 - **A correct final answer that came from flawed reasoning is still a
@@ -131,6 +141,10 @@ interval and increments `wrong_count`. It prints what it did.
 
 Path: `mistakes/chNN/{id}.md`. Create `mistakes/chNN/` and
 `mistakes/chNN/images/` if they don't exist.
+
+Before writing: every math expression in `Where`, `Why`, and `Lesson` must be
+in LaTeX (`$…$` inline, `$$…$$` display). No plain-text `^`, no Unicode
+superscripts like `²`, `³`, no `√`. If your draft has any, LaTeX-ify it first.
 
 If the file doesn't exist yet, start with:
 
