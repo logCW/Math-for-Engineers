@@ -72,3 +72,11 @@
   last_attempt: 2026-07-21
   next_review: 2026-07-22
   interval_index: 0
+- id: thomas15e-3.4-7
+  source: 'Thomas Calculus 15e, 3.4 #7'
+  chapter: '3'
+  topic: distance-vs-displacement
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
