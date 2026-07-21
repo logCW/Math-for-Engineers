@@ -128,3 +128,19 @@
   last_attempt: 2026-07-21
   next_review: 2026-07-22
   interval_index: 0
+- id: thomas15e-3.5-33
+  source: 'Thomas Calculus 15e, 3.5 #33a'
+  chapter: '3'
+  topic: exponent-arithmetic
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
+- id: thomas15e-3.5-47
+  source: 'Thomas Calculus 15e, 3.5 #47'
+  chapter: '3'
+  topic: tangent-line-completion
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
