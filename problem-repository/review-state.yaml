@@ -48,3 +48,27 @@
   last_attempt: 2026-07-15
   next_review: 2026-07-16
   interval_index: 0
+- id: thomas15e-3.4-1
+  source: 'Thomas Calculus 15e, 3.4 #1'
+  chapter: '3'
+  topic: average-velocity-definition
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
+- id: thomas15e-3.4-2
+  source: 'Thomas Calculus 15e, 3.4 #2'
+  chapter: '3'
+  topic: average-velocity-definition
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
+- id: thomas15e-3.4-4
+  source: 'Thomas Calculus 15e, 3.4 #4'
+  chapter: '3'
+  topic: average-velocity-definition
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
