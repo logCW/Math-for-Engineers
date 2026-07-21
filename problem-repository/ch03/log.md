@@ -25,3 +25,10 @@
 | 2026-07-21 | 3.4 #7 | ✗ concept | [mistake log](../../mistakes/ch03/thomas15e-3.4-7.md) |
 | 2026-07-21 | 3.4 #15 | ✗ concept | [mistake log](../../mistakes/ch03/thomas15e-3.4-15.md) |
 | 2026-07-21 | 3.4 #19 | ✗ concept | [mistake log](../../mistakes/ch03/thomas15e-3.4-19.md) |
+| 2026-07-21 | 3.5 #3 | ✓ | — |
+| 2026-07-21 | 3.5 #6 | ✓ | — |
+| 2026-07-21 | 3.5 #8 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-8.md) |
+| 2026-07-21 | 3.5 #11 | ✓ | — |
+| 2026-07-21 | 3.5 #17 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-17.md) |
+| 2026-07-21 | 3.5 #25 | ✓ | — |
+| 2026-07-21 | 3.5 #29 | ✓ | — |

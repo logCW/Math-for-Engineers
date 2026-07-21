@@ -96,3 +96,19 @@
   last_attempt: 2026-07-21
   next_review: 2026-07-22
   interval_index: 0
+- id: thomas15e-3.5-8
+  source: 'Thomas Calculus 15e, 3.5 #8'
+  chapter: '3'
+  topic: quotient-rule-execution
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
+- id: thomas15e-3.5-17
+  source: 'Thomas Calculus 15e, 3.5 #17'
+  chapter: '3'
+  topic: product-rule-execution
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
