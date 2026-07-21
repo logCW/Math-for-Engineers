@@ -80,3 +80,11 @@
   last_attempt: 2026-07-21
   next_review: 2026-07-22
   interval_index: 0
+- id: thomas15e-3.4-19
+  source: 'Thomas Calculus 15e, 3.4 #19'
+  chapter: '3'
+  topic: derivative-graph-identification
+  wrong_count: 1
+  last_attempt: 2026-07-21
+  next_review: 2026-07-22
+  interval_index: 0
