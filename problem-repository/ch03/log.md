@@ -37,3 +37,4 @@
 | 2026-07-21 | 3.5 #33a | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-33.md) |
 | 2026-07-21 | 3.5 #47 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-47.md) |
 | 2026-07-21 | 3.5 #41 | ✓ | — |
+| 2026-07-21 | 3.5 #49 | ✓ | — |
