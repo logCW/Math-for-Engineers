@@ -29,6 +29,8 @@
 | 2026-07-21 | 3.5 #6 | ✓ | — |
 | 2026-07-21 | 3.5 #8 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-8.md) |
 | 2026-07-21 | 3.5 #11 | ✓ | — |
+| 2026-07-21 | 3.5 #15 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-15.md) |
 | 2026-07-21 | 3.5 #17 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-17.md) |
+| 2026-07-21 | 3.5 #21 | ✗ calculation | [mistake log](../../mistakes/ch03/thomas15e-3.5-21.md) |
 | 2026-07-21 | 3.5 #25 | ✓ | — |
 | 2026-07-21 | 3.5 #29 | ✓ | — |
