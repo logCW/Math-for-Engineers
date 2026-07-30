@@ -224,3 +224,11 @@
   last_attempt: 2026-07-30
   next_review: 2026-07-31
   interval_index: 0
+- id: thomas15e-10.1-57
+  source: 'Thomas Calculus 15e, 10.1 #57'
+  chapter: '10'
+  topic: chain-rule-omission
+  wrong_count: 1
+  last_attempt: 2026-07-31
+  next_review: 2026-08-01
+  interval_index: 0
