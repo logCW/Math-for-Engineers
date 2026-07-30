@@ -232,3 +232,11 @@
   last_attempt: 2026-07-31
   next_review: 2026-08-01
   interval_index: 0
+- id: thomas15e-10.1-101
+  source: 'Thomas Calculus 15e, 10.1 #101'
+  chapter: '10'
+  topic: recursive-limit-fixed-point
+  wrong_count: 1
+  last_attempt: 2026-07-31
+  next_review: 2026-08-01
+  interval_index: 0
