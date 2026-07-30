@@ -144,3 +144,43 @@
   last_attempt: 2026-07-21
   next_review: 2026-07-22
   interval_index: 0
+- id: thomas15e-10.1-8
+  source: 'Thomas Calculus 15e, 10.1 #8'
+  chapter: '10'
+  topic: recursion-index-shift
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-19
+  source: 'Thomas Calculus 15e, 10.1 #19'
+  chapter: '10'
+  topic: recursive-not-closed-form
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-20
+  source: 'Thomas Calculus 15e, 10.1 #20'
+  chapter: '10'
+  topic: recursive-not-closed-form
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-21
+  source: 'Thomas Calculus 15e, 10.1 #21'
+  chapter: '10'
+  topic: recursive-not-closed-form
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-22
+  source: 'Thomas Calculus 15e, 10.1 #22'
+  chapter: '10'
+  topic: recursive-not-closed-form
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
