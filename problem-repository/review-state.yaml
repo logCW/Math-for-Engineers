@@ -184,3 +184,35 @@
   last_attempt: 2026-07-30
   next_review: 2026-07-31
   interval_index: 0
+- id: thomas15e-10.1-34
+  source: 'Thomas Calculus 15e, 10.1 #34'
+  chapter: '10'
+  topic: sequence-limit-normalization
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-39
+  source: 'Thomas Calculus 15e, 10.1 #39'
+  chapter: '10'
+  topic: oscillating-term-arithmetic
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-43
+  source: 'Thomas Calculus 15e, 10.1 #43'
+  chapter: '10'
+  topic: product-law-misapplication
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
+- id: thomas15e-10.1-44
+  source: 'Thomas Calculus 15e, 10.1 #44'
+  chapter: '10'
+  topic: product-law-misapplication
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
