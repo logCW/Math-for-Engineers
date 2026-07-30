@@ -216,3 +216,11 @@
   last_attempt: 2026-07-30
   next_review: 2026-07-31
   interval_index: 0
+- id: thomas15e-10.1-51
+  source: 'Thomas Calculus 15e, 10.1 #51'
+  chapter: '10'
+  topic: exponential-derivative-rule
+  wrong_count: 1
+  last_attempt: 2026-07-30
+  next_review: 2026-07-31
+  interval_index: 0
