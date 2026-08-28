@@ -33,3 +33,4 @@
 | 2026-07-31 | 10.1 #55 | ✓ | — |
 | 2026-07-31 | 10.1 #57 | ✗ concept | [mistake log](../../mistakes/ch10/thomas15e-10.1-57.md) |
 | 2026-07-31 | 10.1 #101 | ✗ no-approach | [mistake log](../../mistakes/ch10/thomas15e-10.1-101.md) |
+| 2026-08-28 | Ch.10 Practice #1 | ✓ | — |
